@@ -182,7 +182,7 @@ stress --cpu $(nproc) --timeout 120
 
 echo "Memory Stress Test"
 sudo apt install -y stress
-stress --vm 2 --vm-bytes 80% --timeout 120
+stress --vm 2 --vm-bytes 80 --timeout 120
 ```
 
 ---
