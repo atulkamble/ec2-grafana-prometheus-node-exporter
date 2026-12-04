@@ -177,7 +177,9 @@ http://EC2-PUBLIC-IP:3000
 * Password: `admin`
 
 ---
-# Prometheus
+# Install Prometheus
+
+## 🔹 Step 1: Install WinSCP & Download Prometheus
 
 ## WinSCP  >> Install 
 https://winscp.net/eng/download.php
@@ -187,7 +189,7 @@ https://prometheus.io/download/
 
 
 
-## 🔹 Step 3: Copy Prometheus Binary to EC2
+## 🔹 Step 2: Copy Prometheus Binary to EC2
 
 ### SCP from Local Machine (macOS/Linux)
 
@@ -199,7 +201,7 @@ ec2-user@ec2-98-82-185-137.compute-1.amazonaws.com:/home/ec2-user/
 
 ---
 
-## 🔹 Step 4: Move & Extract Prometheus
+## 🔹 Step 3: Move & Extract Prometheus
 
 ```bash
 sudo mv prometheus-3.5.3.linux-amd64.tar.gz /opt
