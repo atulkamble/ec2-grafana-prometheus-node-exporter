@@ -138,9 +138,9 @@ http://54.196.175.232:9100/
 
 ---
 
-## 🔹 Step 8: Install Grafana (Enterprise Edition)
+# Install Grafana (Enterprise Edition)
 
-### Install Grafana RPM
+### Step 1: Install Grafana RPM
 
 ```bash
 sudo yum update -y
@@ -157,7 +157,7 @@ grafana-server --version
 
 ---
 
-## 🔹 Step 9: Start & Enable Grafana Service
+## 🔹 Step 2: Start & Enable Grafana Service
 
 ```bash
 sudo systemctl start grafana-server
@@ -177,6 +177,7 @@ http://EC2-PUBLIC-IP:3000
 * Password: `admin`
 
 ---
+# Prometheus
 
 ## WinSCP  >> Install 
 https://winscp.net/eng/download.php
@@ -186,7 +187,7 @@ https://prometheus.io/download/
 
 
 
-## 🔹 Step 10: Copy Prometheus Binary to EC2
+## 🔹 Step 3: Copy Prometheus Binary to EC2
 
 ### SCP from Local Machine (macOS/Linux)
 
@@ -198,7 +199,7 @@ ec2-user@ec2-98-82-185-137.compute-1.amazonaws.com:/home/ec2-user/
 
 ---
 
-## 🔹 Step 11: Move & Extract Prometheus
+## 🔹 Step 4: Move & Extract Prometheus
 
 ```bash
 sudo mv prometheus-3.5.3.linux-amd64.tar.gz /opt
@@ -210,7 +211,7 @@ sudo rm prometheus-3.5.3.linux-amd64.tar.gz
 
 ---
 
-## 🔹 Step 12: Create Prometheus System User
+## 🔹 Step 5: Create Prometheus System User
 
 ```bash
 sudo useradd --no-create-home --shell /bin/false prometheus
