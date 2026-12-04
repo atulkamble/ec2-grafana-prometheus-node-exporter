@@ -170,6 +170,9 @@ sudo systemctl status grafana-server
 ```
 http://EC2-PUBLIC-IP:3000
 ```
+```
+http://54.196.175.232:3000
+```
 
 **Default Credentials**
 
@@ -213,7 +216,7 @@ sudo rm prometheus-3.5.3.linux-amd64.tar.gz
 
 ---
 
-## 🔹 Step 5: Create Prometheus System User
+## 🔹 Step 4: Create Prometheus System User
 
 ```bash
 sudo useradd --no-create-home --shell /bin/false prometheus
@@ -221,7 +224,7 @@ sudo useradd --no-create-home --shell /bin/false prometheus
 
 ---
 
-## 🔹 Step 13: Configure Prometheus Directories
+## 🔹 Step 5: Configure Prometheus Directories
 
 ```bash
 cd /opt/prometheus
@@ -235,7 +238,7 @@ sudo mkdir /var/lib/prometheus
 sudo cp prometheus.yml /etc/prometheus/
 ```
 
-### Set Permissions
+## 🔹 Step 6: Set Permissions
 
 ```bash
 sudo chown -R prometheus:prometheus /etc/prometheus 
@@ -248,13 +251,13 @@ sudo chmod -R 755 /var/lib/prometheus
 
 ---
 
-## 🔹 Step 14: Create Prometheus systemd Service
+## 🔹 Step 7: Create Prometheus systemd Service
 
 ```bash
 sudo nano /etc/systemd/system/prometheus.service
 ```
 
-### 📄 Paste the Following Configuration
+## 🔹 Step 8: Paste the Following Configuration
 
 ```ini
 [Unit]
@@ -278,7 +281,7 @@ WantedBy=multi-user.target
 
 ---
 
-## 🔹 Step 15: Update Prometheus Config
+## 🔹 Step 9: Update Prometheus Config
 
 remove config file 
 ```
@@ -333,6 +336,10 @@ sudo systemctl status prometheus
 
 ```
 http://<EC2-PUBLIC-IP>:9090
+```
+example: 
+```
+http://54.196.175.232:9000
 ```
 ---
 
