@@ -32,13 +32,7 @@
 * **Prometheus** → Metrics collection & storage (Port `9090`)
 * **Systemd** → Manages Prometheus & Grafana as services
 
----
 
-## 🔹 Step 1: Update EC2 System
-
-```bash
-sudo yum update -y
-```
 
 ---
 
@@ -48,6 +42,13 @@ sudo yum update -y
 
 **Node Exporter** is a component of Prometheus used to collect system-level metrics like CPU, memory, disk, and network from Linux servers.
 
+---
+
+## 🔹 Step 1: Update EC2 System
+
+```bash
+sudo yum update -y
+```
 ---
 
 ## 🔹 Step 2: Download & Extract
@@ -126,6 +127,11 @@ Open browser:
 
 ```
 http://EC2-PUBLIC-IP:9100/metrics
+```
+
+example:
+```
+http://54.196.175.232:9100/
 ```
 
 ✔ You should see system metrics output
