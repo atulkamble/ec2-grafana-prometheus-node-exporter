@@ -190,19 +190,6 @@ https://winscp.net/eng/download.php
 ## Download Prometheus Setup | LTS/Linux
 https://prometheus.io/download/
 
-OR 
-
-```
-wget https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-amd64.tar.gz
-
-echo '68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34  prometheus-3.16.0.linux-amd64.tar.gz' \
-  | sha256sum -c - &&
-  tar -xzf prometheus-3.16.0.linux-amd64.tar.gz &&
-  ./prometheus-3.16.0.linux-amd64/prometheus --version
-```
-
-
-
 ## 🔹 Step 2: Copy Prometheus Binary to EC2
 
 ### SCP from Local Machine (macOS/Linux)
@@ -212,7 +199,17 @@ scp -i /Users/atul/Downloads/grafana.pem \
 /Users/atul/Downloads/prometheus-3.16.0.linux-amd64.tar.gz \
 ec2-user@ec2-54-196-175-232.compute-1.amazonaws.com:/home/ec2-user/
 ```
+OR 
 
+
+```
+wget https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-amd64.tar.gz
+
+echo '68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34  prometheus-3.16.0.linux-amd64.tar.gz' \
+  | sha256sum -c - &&
+  tar -xzf prometheus-3.16.0.linux-amd64.tar.gz &&
+  ./prometheus-3.16.0.linux-amd64/prometheus --version
+```
 ---
 
 ## 🔹 Step 3: Move & Extract Prometheus
