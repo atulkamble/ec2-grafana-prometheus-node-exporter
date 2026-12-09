@@ -144,6 +144,7 @@ http://54.196.175.232:9100/
 ### Step 1: Install Grafana RPM
 
 ```bash
+cd
 sudo yum update -y
 sudo yum install wget tar -y
 sudo yum install make -y
